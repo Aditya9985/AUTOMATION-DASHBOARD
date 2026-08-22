@@ -22,7 +22,8 @@ import {
   Search,
   Send,
   UserPlus,
-  Map
+  Map,
+  Briefcase
 } from 'lucide-react';
 import { TRAINING_DATA } from './data/challenges';
 
@@ -745,6 +746,114 @@ const UserView = ({ user, tasks, discussions, onAsk, onSubmitTask, users, onUpda
   );
 };
 
+const ResumeView = () => {
+  return (
+    <div className="card" style={{ maxWidth: '900px', margin: '0 auto', padding: '2.5rem', display: 'flex', flexDirection: 'column', gap: '2.5rem', boxShadow: '0 4px 20px -2px rgba(0,0,0,0.05)', borderRadius: '24px' }}>
+      {/* Header section with contact info */}
+      <div style={{ borderBottom: '2px solid #f1f5f9', paddingBottom: '2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1.5rem' }}>
+        <div>
+          <h1 style={{ fontSize: '2.5rem', fontWeight: 900, color: '#0f172a', letterSpacing: '-1px', marginBottom: '0.25rem' }}>Mahaprasad Behera</h1>
+          <p style={{ fontSize: '1.25rem', color: 'var(--primary)', fontWeight: 800 }}>Senior Automation QA Engineer & SDET</p>
+        </div>
+        <div style={{ display: 'grid', gap: '0.4rem', textAlign: 'right', fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', justifyContent: 'flex-end' }}>📧 mahaprasad@example.com</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', justifyContent: 'flex-end' }}>🔗 github.com/MahaprasadBehera</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', justifyContent: 'flex-end' }}>📍 Bhubaneswar, India</div>
+        </div>
+      </div>
+
+      {/* Profile summary */}
+      <div>
+        <h3 style={{ borderBottom: '2px solid #f1f5f9', paddingBottom: '0.5rem', marginBottom: '1rem', color: '#0f172a', fontWeight: 800 }}>Professional Summary</h3>
+        <p style={{ lineHeight: 1.7, color: '#475569', fontSize: '0.975rem', margin: 0 }}>
+          Dedicated and results-driven QA Automation Engineer with over 4 years of experience building scalable test automation frameworks for web, mobile, and API applications. Proficient in designing robust CI/CD pipelines, optimizing test suites, and leading quality engineering teams to accelerate product delivery.
+        </p>
+      </div>
+
+      {/* Skills Grid */}
+      <div>
+        <h3 style={{ borderBottom: '2px solid #f1f5f9', paddingBottom: '0.5rem', marginBottom: '1.25rem', color: '#0f172a', fontWeight: 800 }}>Technical Skills</h3>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
+          <div className="card" style={{ padding: '1.5rem', background: '#f8fafc', border: '1px solid #f1f5f9', borderRadius: '16px' }}>
+            <h4 style={{ color: 'var(--primary)', marginBottom: '1rem', fontWeight: 800, fontSize: '1rem' }}>Testing Frameworks</h4>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+              <span className="badge bg-success" style={{ background: '#ecfdf5', color: '#059669', border: '1px solid #d1fae5' }}>Selenium WebDriver</span>
+              <span className="badge bg-success" style={{ background: '#ecfdf5', color: '#059669', border: '1px solid #d1fae5' }}>Playwright</span>
+              <span className="badge bg-success" style={{ background: '#ecfdf5', color: '#059669', border: '1px solid #d1fae5' }}>Appium</span>
+              <span className="badge bg-success" style={{ background: '#ecfdf5', color: '#059669', border: '1px solid #d1fae5' }}>TestNG / JUnit</span>
+              <span className="badge bg-success" style={{ background: '#ecfdf5', color: '#059669', border: '1px solid #d1fae5' }}>Cucumber BDD</span>
+            </div>
+          </div>
+          <div className="card" style={{ padding: '1.5rem', background: '#f8fafc', border: '1px solid #f1f5f9', borderRadius: '16px' }}>
+            <h4 style={{ color: 'var(--primary)', marginBottom: '1rem', fontWeight: 800, fontSize: '1rem' }}>Languages & Tools</h4>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+              <span className="badge bg-info" style={{ background: '#f0f9ff', color: '#0369a1', border: '1px solid #e0f2fe' }}>Java</span>
+              <span className="badge bg-info" style={{ background: '#f0f9ff', color: '#0369a1', border: '1px solid #e0f2fe' }}>JavaScript (ES6+)</span>
+              <span className="badge bg-info" style={{ background: '#f0f9ff', color: '#0369a1', border: '1px solid #e0f2fe' }}>Python</span>
+              <span className="badge bg-info" style={{ background: '#f0f9ff', color: '#0369a1', border: '1px solid #e0f2fe' }}>Git / GitHub</span>
+              <span className="badge bg-info" style={{ background: '#f0f9ff', color: '#0369a1', border: '1px solid #e0f2fe' }}>Postman</span>
+            </div>
+          </div>
+          <div className="card" style={{ padding: '1.5rem', background: '#f8fafc', border: '1px solid #f1f5f9', borderRadius: '16px' }}>
+            <h4 style={{ color: 'var(--primary)', marginBottom: '1rem', fontWeight: 800, fontSize: '1rem' }}>Full Stack & DevOps</h4>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+              <span className="badge bg-warning" style={{ background: '#fffbeb', color: '#d97706', border: '1px solid #fef3c7' }}>React.js</span>
+              <span className="badge bg-warning" style={{ background: '#fffbeb', color: '#d97706', border: '1px solid #fef3c7' }}>Node.js</span>
+              <span className="badge bg-warning" style={{ background: '#fffbeb', color: '#d97706', border: '1px solid #fef3c7' }}>Supabase / SQL</span>
+              <span className="badge bg-warning" style={{ background: '#fffbeb', color: '#d97706', border: '1px solid #fef3c7' }}>Jenkins CI/CD</span>
+              <span className="badge bg-warning" style={{ background: '#fffbeb', color: '#d97706', border: '1px solid #fef3c7' }}>Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Highlighted Project: THIS PROJECT */}
+      <div>
+        <h3 style={{ borderBottom: '2px solid #f1f5f9', paddingBottom: '0.5rem', marginBottom: '1rem', color: '#0f172a', fontWeight: 800 }}>About This Project</h3>
+        <div className="card" style={{ borderLeft: '4px solid var(--primary)', padding: '1.75rem', background: 'var(--primary-glow)', borderRadius: '0 16px 16px 0', borderTop: '1px solid #e2e8f0', borderRight: '1px solid #e2e8f0', borderBottom: '1px solid #e2e8f0' }}>
+          <h4 style={{ color: '#0f172a', fontWeight: 800, marginBottom: '0.75rem', fontSize: '1.1rem' }}>🚀 Cloud-Connected QA Automation Hub & Leaderboard</h4>
+          <p style={{ fontSize: '0.975rem', lineHeight: 1.7, color: '#334155', marginBottom: '1.25rem' }}>
+            An interactive gamified dashboard designed for QA engineering teams to learn frameworks, track project tasks, manage workspace layout, and facilitate community collaboration.
+          </p>
+          <ul style={{ paddingLeft: '1.25rem', margin: 0, fontSize: '0.9375rem', color: '#475569', display: 'grid', gap: '0.65rem' }}>
+            <li><strong>Live Leaderboard & Ranks:</strong> Gamifies team performance through active QA challenges (Selenium, Playwright, Appium) with auto-rank upgrades.</li>
+            <li><strong>Interactive Seat Mapper:</strong> SVG-based visual mapping system enabling live seat assignments for QA engineers.</li>
+            <li><strong>Supabase Integration:</strong> Connected to a PostgreSQL backend utilizing real-time channels for instant UI updates.</li>
+            <li><strong>Submission Proof Management:</strong> Provides simple proof upload paths for testers and point-approval flows for managers.</li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Experience */}
+      <div>
+        <h3 style={{ borderBottom: '2px solid #f1f5f9', paddingBottom: '0.5rem', marginBottom: '1.5rem', color: '#0f172a', fontWeight: 800 }}>Professional Experience</h3>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+          <div style={{ position: 'relative' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 800, flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.25rem' }}>
+              <span style={{ color: '#0f172a', fontSize: '1.05rem' }}>Senior QA Automation Lead</span>
+              <span style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', fontWeight: 600 }}>2024 - Present</span>
+            </div>
+            <div style={{ fontSize: '0.9rem', color: 'var(--primary)', fontWeight: 700, marginBottom: '0.75rem' }}>Automation Excellence Tech</div>
+            <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: '#475569', margin: 0 }}>
+              Led a team of 4 QA engineers to automate regression suites, reducing regression cycle times by 40%. Designed scalable Page Object Model (POM) frameworks using Playwright and Cucumber.
+            </p>
+          </div>
+          <div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 800, flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.25rem' }}>
+              <span style={{ color: '#0f172a', fontSize: '1.05rem' }}>Software Development Engineer in Test (SDET)</span>
+              <span style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', fontWeight: 600 }}>2022 - 2024</span>
+            </div>
+            <div style={{ fontSize: '0.9rem', color: 'var(--primary)', fontWeight: 700, marginBottom: '0.75rem' }}>Global Systems Group</div>
+            <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: '#475569', margin: 0 }}>
+              Built automated API testing suites using REST Assured and Jenkins pipelines. Scaled Selenium automation scripts running in parallel Docker containers to minimize build execution bottlenecks.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
 // --- AUTH ---
 
 const Login = ({ onLogin, users }) => {
@@ -768,7 +877,7 @@ const Login = ({ onLogin, users }) => {
     <div className="auth-page">
       <div className="auth-form-card">
         <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
-          <img src="/image.png" alt="ApMoSys" style={{ height: '70px', marginBottom: '1rem', objectFit: 'contain' }} />
+          <img src="/logo.jpg" alt="Automation Hub Logo" style={{ height: '70px', marginBottom: '1rem', objectFit: 'contain' }} />
           <h1 style={{ marginTop: '0.5rem', letterSpacing: '-1px', color: '#0f172a' }}>Automation Testers</h1>
           <p style={{ color: 'var(--text-secondary)' }}>Cloud Connected Automation Hub</p>
         </div>
@@ -881,7 +990,7 @@ export default function App() {
     <div className="app-container">
       <aside className="sidebar">
         <div className="logo" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <img src="/image.png" alt="Logo" style={{ height: '28px', objectFit: 'contain' }} />
+          <img src="/logo.jpg" alt="Logo" style={{ height: '28px', objectFit: 'contain' }} />
           <span style={{ fontSize: '1.1rem', fontWeight: 900 }}>Testers</span>
         </div>
         
@@ -889,6 +998,7 @@ export default function App() {
           <div className={`nav-item ${activeTab === 'overview' ? 'active' : ''}`} onClick={() => setActiveTab('overview')}><LayoutDashboard size={18} /> Overview</div>
           <div className={`nav-item ${activeTab === 'training' ? 'active' : ''}`} onClick={() => setActiveTab('training')}><Target size={18} /> Training Hub</div>
           <div className={`nav-item ${activeTab === 'community' ? 'active' : ''}`} onClick={() => setActiveTab('community')}><Users size={18} /> Team Connect</div>
+          {user.role === 'user' && <div className={`nav-item ${activeTab === 'resume' ? 'active' : ''}`} onClick={() => setActiveTab('resume')}><Briefcase size={18} /> My Resume</div>}
           {user.role === 'manager' && <div className={`nav-item ${activeTab === 'add_emp' ? 'active' : ''}`} onClick={() => setActiveTab('add_emp')}><UserPlus size={18} /> Add Freshers</div>}
           <div style={{ margin: '1rem 0', borderTop: '1px solid #e2e8f0' }}></div>
           <div className={`nav-item ${activeTab === 'help' ? 'active' : ''}`} onClick={() => setActiveTab('help')}><HelpCircle size={18} /> How to Use</div>
@@ -963,6 +1073,8 @@ export default function App() {
               currentUser={user} 
             />
           </div>
+        ) : activeTab === 'resume' ? (
+          <ResumeView />
         ) : activeTab === 'help' ? (
           <HelpView role={user.role} />
         ) : (
